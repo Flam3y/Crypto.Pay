@@ -9,11 +9,31 @@
     <Title>Crypto.Pay</Title>
     <Authors>Flam3y</Authors>
     <Description>Crypto Pay is a payment system based on Crypto Bot that allows you to accept payments in crypto and transfer coins to users using API</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <RepositoryUrl>https://github.com/Flam3y/Crypto.Pay</RepositoryUrl>
+    <PackageTags>Telegram;Cryptocurrency;API</PackageTags>
+    <AssemblyVersion>0.1</AssemblyVersion>
+    <FileVersion>0.1</FileVersion>
   </PropertyGroup>
 
   <ItemGroup>
     <Folder Include="Args\NewFolder\" />
     <Folder Include="NewFolder\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="icon.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
   </ItemGroup>
 
 </Project>
