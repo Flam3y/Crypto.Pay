@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyTitle>Crypto.Pay</AssemblyTitle>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>Crypto.Pay</Title>
+    <Authors>Flam3y</Authors>
+    <Description>Crypto Pay is a payment system based on Crypto Bot that allows you to accept payments in crypto and transfer coins to users using API</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Args\NewFolder\" />
+    <Folder Include="NewFolder\" />
+  </ItemGroup>
+
+</Project>
